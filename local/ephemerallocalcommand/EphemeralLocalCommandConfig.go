@@ -20,29 +20,29 @@ type EphemeralLocalCommandConfig struct {
 	Provider cdktn.TerraformProvider `field:"optional" json:"provider" yaml:"provider"`
 	// Executable name to be discovered on the PATH or absolute path to executable.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/local/2.9.0/docs/ephemeral-resources/command#command EphemeralLocalCommand#command}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/local/2.9.1/docs/ephemeral-resources/command#command EphemeralLocalCommand#command}
 	Command *string `field:"required" json:"command" yaml:"command"`
 	// Indicates that the command returning a non-zero exit code should be treated as a successful execution.
 	//
 	// Further assertions can be made of the `exit_code` value with the [`check` block](https://developer.hashicorp.com/terraform/language/block/check). Defaults to false.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/local/2.9.0/docs/ephemeral-resources/command#allow_non_zero_exit_code EphemeralLocalCommand#allow_non_zero_exit_code}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/local/2.9.1/docs/ephemeral-resources/command#allow_non_zero_exit_code EphemeralLocalCommand#allow_non_zero_exit_code}
 	AllowNonZeroExitCode interface{} `field:"optional" json:"allowNonZeroExitCode" yaml:"allowNonZeroExitCode"`
 	// Arguments to be passed to the given command. Any `null` arguments will be removed from the list.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/local/2.9.0/docs/ephemeral-resources/command#arguments EphemeralLocalCommand#arguments}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/local/2.9.1/docs/ephemeral-resources/command#arguments EphemeralLocalCommand#arguments}
 	Arguments *[]*string `field:"optional" json:"arguments" yaml:"arguments"`
 	// Data to be passed to the given command's standard input as a UTF-8 string.
 	//
 	// [Terraform values](https://developer.hashicorp.com/terraform/language/expressions/types) can be encoded by any Terraform encode function, for example, [`jsonencode`](https://developer.hashicorp.com/terraform/language/functions/jsonencode).
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/local/2.9.0/docs/ephemeral-resources/command#stdin EphemeralLocalCommand#stdin}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/local/2.9.1/docs/ephemeral-resources/command#stdin EphemeralLocalCommand#stdin}
 	Stdin *string `field:"optional" json:"stdin" yaml:"stdin"`
 	// The directory path where the command should be executed, either an absolute path or relative to the Terraform working directory.
 	//
 	// If not provided, defaults to the Terraform working directory.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/local/2.9.0/docs/ephemeral-resources/command#working_directory EphemeralLocalCommand#working_directory}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/local/2.9.1/docs/ephemeral-resources/command#working_directory EphemeralLocalCommand#working_directory}
 	WorkingDirectory *string `field:"optional" json:"workingDirectory" yaml:"workingDirectory"`
 }
 

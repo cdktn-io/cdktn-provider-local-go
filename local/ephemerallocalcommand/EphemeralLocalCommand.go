@@ -12,7 +12,7 @@ import (
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/hashicorp/local/2.9.0/docs/ephemeral-resources/command local_command}.
+// Represents a {@link https://registry.terraform.io/providers/hashicorp/local/2.9.1/docs/ephemeral-resources/command local_command}.
 type EphemeralLocalCommand interface {
 	cdktn.TerraformEphemeralResource
 	AllowNonZeroExitCode() interface{}
@@ -414,7 +414,7 @@ func (j *jsiiProxy_EphemeralLocalCommand) WorkingDirectoryInput() *string {
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/local/2.9.0/docs/ephemeral-resources/command local_command} Ephemeral Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/local/2.9.1/docs/ephemeral-resources/command local_command} Ephemeral Resource.
 func NewEphemeralLocalCommand(scope constructs.Construct, id *string, config *EphemeralLocalCommandConfig) EphemeralLocalCommand {
 	_init_.Initialize()
 
@@ -432,7 +432,7 @@ func NewEphemeralLocalCommand(scope constructs.Construct, id *string, config *Ep
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/hashicorp/local/2.9.0/docs/ephemeral-resources/command local_command} Ephemeral Resource.
+// Create a new {@link https://registry.terraform.io/providers/hashicorp/local/2.9.1/docs/ephemeral-resources/command local_command} Ephemeral Resource.
 func NewEphemeralLocalCommand_Override(e EphemeralLocalCommand, scope constructs.Construct, id *string, config *EphemeralLocalCommandConfig) {
 	_init_.Initialize()
 
