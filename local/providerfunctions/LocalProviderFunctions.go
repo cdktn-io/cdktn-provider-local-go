@@ -5,7 +5,7 @@ package providerfunctions
 
 import (
 	_jsii_ "github.com/aws/jsii-runtime-go/runtime"
-	_init_ "github.com/cdktn-io/cdktn-provider-local-go/local/v14/jsii"
+	_init_ "github.com/cdktn-io/cdktn-provider-local-go/local/v15/jsii"
 
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
