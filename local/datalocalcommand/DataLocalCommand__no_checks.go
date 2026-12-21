@@ -7,6 +7,10 @@ package datalocalcommand
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DataLocalCommand) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DataLocalCommand) validateAddOverrideParameters(path *string, value interface{}) error {
 	return nil
 }
@@ -44,6 +48,10 @@ func (d *jsiiProxy_DataLocalCommand) validateGetStringAttributeParameters(terraf
 }
 
 func (d *jsiiProxy_DataLocalCommand) validateGetStringMapAttributeParameters(terraformAttribute *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DataLocalCommand) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

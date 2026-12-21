@@ -14,6 +14,7 @@ func init() {
 		"@cdktn/provider-local.ephemeralLocalCommand.EphemeralLocalCommand",
 		reflect.TypeOf((*EphemeralLocalCommand)(nil)).Elem(),
 		[]_jsii_.Member{
+			_jsii_.MemberMethod{JsiiMethod: "addDependsOn", GoMethod: "AddDependsOn"},
 			_jsii_.MemberMethod{JsiiMethod: "addOverride", GoMethod: "AddOverride"},
 			_jsii_.MemberProperty{JsiiProperty: "allowNonZeroExitCode", GoGetter: "AllowNonZeroExitCode"},
 			_jsii_.MemberProperty{JsiiProperty: "allowNonZeroExitCodeInput", GoGetter: "AllowNonZeroExitCodeInput"},

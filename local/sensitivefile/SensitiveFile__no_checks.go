@@ -7,6 +7,10 @@ package sensitivefile
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (s *jsiiProxy_SensitiveFile) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (s *jsiiProxy_SensitiveFile) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (s *jsiiProxy_SensitiveFile) validateGetStringMapAttributeParameters(terraf
 }
 
 func (s *jsiiProxy_SensitiveFile) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (s *jsiiProxy_SensitiveFile) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

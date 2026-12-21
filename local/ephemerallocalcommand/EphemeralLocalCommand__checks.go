@@ -14,6 +14,14 @@ import (
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
+func (e *jsiiProxy_EphemeralLocalCommand) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	if dependency == nil {
+		return fmt.Errorf("parameter dependency is required, but nil was provided")
+	}
+
+	return nil
+}
+
 func (e *jsiiProxy_EphemeralLocalCommand) validateAddOverrideParameters(path *string, value interface{}) error {
 	if path == nil {
 		return fmt.Errorf("parameter path is required, but nil was provided")
